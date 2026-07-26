@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Roadmap & Progress Tracker | Dark Orange Edition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-glow"></div>
+
+    <div class="app-container">
+        <!-- HEADER SECTION -->
+        <header class="main-header">
+            <div class="brand">
+                <div class="brand-icon">☕</div>
+                <div class="brand-text">
+                    <h1>Java Engineer Roadmap</h1>
+                    <p class="subtitle">УжНУ (121 / 125 / 123) ➔ Junior Java Backend Developer</p>
+                </div>
+            </div>
+            <div class="header-status">
+                <div class="target-badge">
+                    <span class="pulse-dot"></span>
+                    <span>Цель: Работа через 6–8 месяцев</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- DASHBOARD METRICS -->
+        <section class="dashboard-grid">
+            <div class="metric-card">
+                <div class="metric-header">
+                    <span class="metric-title">ПРОГРЕСС ОБУЧЕНИЯ</span>
+                    <span class="metric-icon">🎯</span>
+                </div>
+                <div class="metric-value" id="overall-percentage">0%</div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar-fill" id="progress-fill"></div>
+                </div>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-header">
+                    <span class="metric-title">ВЫПОЛНЕНО ЗАДАЧ</span>
+                    <span class="metric-icon">🔥</span>
+                </div>
+                <div class="metric-value" id="tasks-count">0 / 21</div>
+                <div class="metric-subtext" id="remaining-count">Осталось: 21 шаг</div>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-header">
+                    <span class="metric-title">АКТИВНЫЙ ЭТАП</span>
+                    <span class="metric-icon">⚡</span>
+                </div>
+                <div class="metric-value-sm" id="current-stage-title">Этап 1: Java Core</div>
+                <div class="metric-subtext">Фокус на базовые концепции ООП</div>
+            </div>
+        </section>
+
+        <!-- CONTROL PANEL -->
+        <div class="controls-panel">
+            <div class="filter-group">
+                <button class="filter-btn active" data-filter="all">Все задачи</button>
+                <button class="filter-btn" data-filter="pending">В процессе</button>
+                <button class="filter-btn" data-filter="completed">Завершенные</button>
+            </div>
+            <div class="actions-group">
+                <button class="action-btn" id="btn-export">
+                    <span>💾</span> Экспорт
+                </button>
+                <button class="action-btn" id="btn-import">
+                    <span>📂</span> Импорт
+                </button>
+                <button class="action-btn btn-danger" id="btn-reset">
+                    <span>🔄</span> Сброс
+                </button>
+            </div>
+        </div>
+
+        <!-- ROADMAP STAGES SECTION -->
+        <main class="roadmap-stages" id="stages-container">
+            <!-- Stages will be dynamically generated or styled here -->
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="main-footer">
+            <p>План подготовлен для параллельного изучения во время учебы в УжНУ. Все данные сохраняются в вашем браузере.</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
