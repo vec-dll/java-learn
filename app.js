@@ -1,4 +1,4 @@
-// ROADMAP DATA STRUCTURE
+// ROADMAP DATA STRUCTURE (С русскими ресурсами)
 const roadmapData = [
     {
         stageNumber: 1,
@@ -7,18 +7,18 @@ const roadmapData = [
         guidance: {
             title: "📖 Стратегия и книги:",
             items: [
-                "Head First Java (2nd ed): Читай главы 1–11 для базового понимания ООП. Игнорируй Swing и старые спецификации.",
+                "Head First Java (2-е изд): Читай главы 1–11 для базового понимания ООП. Игнорируй Swing и старый интерфейс.",
                 "Инструменты: Установи IntelliJ IDEA Community Edition и JDK 17/21 с первого же дня.",
-                "Практика: Пиши код самостоятельно, не скопировав ни одной строчки из видео."
+                "Учебники на русском: Используй Metanit и видеокурс Неймара Алишева на YouTube."
             ]
         },
         tasks: [
             { id: "task-1", title: "1.1 Установка JDK 17/21 и IntelliJ IDEA", desc: "Настройка рабочей среды, написание первой программы 'Hello World'.", links: [{ text: "Скачать JDK 21", url: "https://www.oracle.com/java/technologies/downloads/" }] },
-            { id: "task-2", title: "1.2 Переменные, Типы данных и Операторы", desc: "Примитивные типы, ссылочные типы, ветвления (if/else, switch) и циклы (for, while).", links: [{ text: "W3Schools Java", url: "https://www.w3schools.com/java/" }] },
-            { id: "task-3", title: "1.3 ООП: Инкапсуляция, Наследование, Полиморфизм", desc: "Создание классов, методология ООП, гетеры/сетеры, модификаторы доступа.", links: [{ text: "Baeldung OOP", url: "https://www.baeldung.com/java-oop" }] },
-            { id: "task-4", title: "1.4 Коллекции (Collections Framework)", desc: "ArrayList, LinkedList, HashMap, HashSet. Понимание разницы и производительности.", links: [{ text: "Baeldung Collections", url: "https://www.baeldung.com/java-collections" }] },
-            { id: "task-5", title: "1.5 Исключения (Exceptions) & Stream API", desc: "Обработка ошибок try-catch, лямбда-выражения, Stream API (filter, map, collect).", links: [] },
-            { id: "task-6", title: "💻 Практика: Консольный менеджер проектов", desc: "Напиши консольное приложение без фреймворков для управления задачами и файлами.", links: [] }
+            { id: "task-2", title: "1.2 Переменные, Типы данных и Операторы", desc: "Примитивные типы, ссылочные типы, ветвления (if/else, switch) и циклы (for, while).", links: [{ text: "Metanit: Основы Java", url: "https://metanit.com/java/tutorial/1.1.php" }, { text: "Курс Алишева (YouTube)", url: "https://www.youtube.com/playlist?list=PLAma_mKtxP8KJI3apBZNVM26e-X2JIs2p" }] },
+            { id: "task-3", title: "1.3 ООП: Инкапсуляция, Наследование, Полиморфизм", desc: "Создание классов, методология ООП, гетеры/сетеры, модификаторы доступа.", links: [{ text: "Metanit: ООП в Java", url: "https://metanit.com/java/tutorial/2.1.php" }] },
+            { id: "task-4", title: "1.4 Коллекции (Collections Framework)", desc: "ArrayList, LinkedList, HashMap, HashSet. Понимание разницы и производительности.", links: [{ text: "Metanit: Коллекции", url: "https://metanit.com/java/tutorial/5.1.php" }] },
+            { id: "task-5", title: "1.5 Исключения (Exceptions) & Stream API", desc: "Обработка ошибок try-catch, лямбда-выражения, Stream API (filter, map, collect).", links: [{ text: "Metanit: Stream API", url: "https://metanit.com/java/tutorial/10.1.php" }] },
+            { id: "task-6", title: "💻 Практика: Консольный менеджер задач", desc: "Напиши консольное приложение без фреймворков для управления задачами.", links: [] }
         ],
         skills: [
             "Уверенное понимание базового синтаксиса Java",
@@ -40,10 +40,10 @@ const roadmapData = [
             ]
         },
         tasks: [
-            { id: "task-7", title: "2.1 Git & GitHub", desc: "Освой git init, commit, push, pull, работу с ветками и Pull Request.", links: [{ text: "Learn Git Branching", url: "https://learngitbranching.js.org/?locale=ru_RU" }] },
-            { id: "task-8", title: "2.2 SQL Основы & PostgreSQL", desc: "SELECT, INSERT, UPDATE, DELETE, GROUP BY, INNER/LEFT JOIN.", links: [{ text: "SQL Practice Online", url: "https://www.sql-practice.com/" }] },
-            { id: "task-9", title: "2.3 JDBC & Hibernate (JPA Основы)", desc: "Подключение Java к базе данных, получение и запись данных через код.", links: [] },
-            { id: "task-10", title: "💻 Практика: Интеграция консольного проекта с БД", desc: "Перепиши проект из Этапа 1 так, чтобы данные сохранялись в PostgreSQL.", links: [] }
+            { id: "task-7", title: "2.1 Git & GitHub", desc: "Освой git init, commit, push, pull, работу с ветками и Pull Request.", links: [{ text: "Уроки Git (YouTube)", url: "https://www.youtube.com/results?search_query=git+уроки+для+начинающих" }] },
+            { id: "task-8", title: "2.2 SQL Основы & PostgreSQL", desc: "SELECT, INSERT, UPDATE, DELETE, GROUP BY, INNER/LEFT JOIN.", links: [{ text: "Metanit: PostgreSQL", url: "https://metanit.com/sql/postgresql/" }] },
+            { id: "task-9", title: "2.3 JDBC & Hibernate (JPA Основы)", desc: "Подключение Java к базе данных, получение и запись данных через код.", links: [{ text: "Metanit: Hibernate", url: "https://metanit.com/java/hibernate/" }] },
+            { id: "task-10", title: "💻 Практика: Интеграция проекта с БД", desc: "Перепиши консольный проект так, чтобы данные сохранялись в PostgreSQL.", links: [] }
         ],
         skills: [
             "Хранение кода на GitHub",
@@ -64,8 +64,8 @@ const roadmapData = [
             ]
         },
         tasks: [
-            { id: "task-11", title: "3.1 Maven / Gradle Сборщики", desc: "Управление зависимостями, структура проекта, pom.xml.", links: [] },
-            { id: "task-12", title: "3.2 HTTP Протокол, REST API & JSON", desc: "Структурные веб-запросы, статус-коды (200, 404, 500), JSON форматирование.", links: [{ text: "REST API Guide", url: "https://restfulapi.net/" }] },
+            { id: "task-11", title: "3.1 Maven / Gradle Сборщики", desc: "Управление зависимостями, структура проекта, pom.xml.", links: [{ text: "Metanit: Maven", url: "https://metanit.com/java/tutorial/1.1.php" }] },
+            { id: "task-12", title: "3.2 HTTP Протокол, REST API & JSON", desc: "Структурные веб-запросы, статус-коды (200, 404, 500), JSON форматирование.", links: [{ text: "Уроки REST API (YouTube)", url: "https://www.youtube.com/results?search_query=rest+api+java+уроки" }] },
             { id: "task-13", title: "3.3 Тестирование запросов в Postman", desc: "Создание коллекций запросов, отправка JSON тел на сервер.", links: [] }
         ],
         skills: [
@@ -86,7 +86,7 @@ const roadmapData = [
             ]
         },
         tasks: [
-            { id: "task-14", title: "4.1 Spring Core: IoC и DI", desc: "Аннотации @Component, @Autowired, жизненный цикл бинов.", links: [] },
+            { id: "task-14", title: "4.1 Spring Core: IoC и DI", desc: "Аннотации @Component, @Autowired, жизненный цикл бинов.", links: [{ text: "Metanit: Spring Boot", url: "https://metanit.com/java/spring/" }] },
             { id: "task-15", title: "4.2 Spring Web (REST Controllers)", desc: "Создание эндпоинтов, обработка параметров запроса и JSON.", links: [] },
             { id: "task-16", title: "4.3 Spring Data JPA", desc: "Интерфейс JpaRepository, сущности @Entity, автоматические запросы.", links: [] },
             { id: "task-17", title: "4.4 Spring Security & JWT Авторизация", desc: "Защита API, хэширование паролей, регистрация и вход по токену.", links: [] }
